@@ -1,4 +1,5 @@
-`json
+
+```javascript 
 {
 nodes: [
 	{
@@ -16,4 +17,4 @@ nodes: [
 ]
 parentTable: table
 }
-`
+```
