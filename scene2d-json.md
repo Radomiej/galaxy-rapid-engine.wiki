@@ -25,3 +25,6 @@ parentTable: table
 
 If you want add own .scene file, must create scene2d folder in asset root directory. And put them all json scenes.
 Next, create own screen extends JsonScene2dScreen and override all abstract methods.
+
+Examples scenes:
+[[ConnectToServer|scene-0]]
