@@ -1,4 +1,4 @@
 # Getting started
 
-- [[libgdx gradle build configuration|configuration]]
+- [[Staring guide|configuration]]
 - [[scene2d json|scene2d json]]
