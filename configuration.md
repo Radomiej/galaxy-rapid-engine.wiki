@@ -119,11 +119,11 @@ project(":core") {
 ```
 
 In rapid-engine we use some external dependencies which we must add to our libgdx project. This are:
-vis-ui: 0.9.1
-spine-libgdx-external: 1.0.0 (in feature move to internal part of engine)
-contrib-core: 1.1.0
-contrib-eventbus: 1.1.0
-galaxy-rapid-network: 0.5.0-SNAPSHOT
+* vis-ui: **0.9.1**
+* spine-libgdx-external: **1.0.0** (in feature move to internal part of engine)
+* contrib-core: **1.1.0**
+* contrib-eventbus: **1.1.0**
+* galaxy-rapid-network: **0.5.0-SNAPSHOT**
 
 *Some modules in rapid-engine like multiplayer and download isn`t available on GWT.
 **Support for GWT is experimental on this moment.
