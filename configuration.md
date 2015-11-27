@@ -1,6 +1,6 @@
 Instalation guide
 
-1. This is start build.gradle where we import all necesary dependences.
+1. This is start build.gradle where we import all necesary dependencies.
 
 ```gradle
 allprojects {
