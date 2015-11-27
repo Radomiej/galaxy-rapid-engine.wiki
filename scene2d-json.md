@@ -27,4 +27,4 @@ If you want add own .scene file, must create scene2d folder in asset root direct
 Next, create own screen extends JsonScene2dScreen and override all abstract methods.
 
 Examples scenes:
-[[ConnectToServer|scene-0]]
+* [[ConnectToServer|scene-0]]
